@@ -14,6 +14,14 @@ Cadastrar clientes informando **nome**, **e-mail**, **tipo de cliente** e **CEP*
 4. A regra de atendimento é aplicada conforme o **TipoCliente** (Strategy).
 5. O cliente é salvo e a API retorna um response formatado (DTO).
 
+## Tipos de cliente
+
+Você pode cadastrar clientes com os seguintes tipos:
+
+- `COMUM`
+- `VIP`
+- `EMPRESA`
+
 ## Tecnologias utilizadas
 
 - Java 21
@@ -99,6 +107,12 @@ No Windows (PowerShell), você também pode usar:
 ```powershell
 .\mvnw.cmd clean test
 .\mvnw.cmd spring-boot:run
+```
+
+Se você estiver no terminal do **Visual Studio Code** ou no terminal da **Antigravity IDE** e tiver o Maven instalado no `PATH`, também pode executar:
+
+```bash
+mvn spring-boot:run
 ```
 
 ## H2 Console
